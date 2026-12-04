@@ -1,1 +1,10 @@
-{"completo":"https://4kingz.itch.io","jogos":[]}
+{
+    "completo":  "https://4kingz.itch.io",
+    "jogos":  [
+
+              ],
+    "launcher_versao":  "1.0.0",
+    "launcher_tag":  "launcher",
+    "launcher_arquivo":  "4N-Demos.exe",
+    "launcher_sha256":  "af4daa067c63f414ce3faf3cc3ff5331c4e0a40199fd040b91708b14e3192984"
+}
