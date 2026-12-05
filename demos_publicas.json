@@ -48,6 +48,64 @@
                                     "sha256":  "bc8758bca6fe2ea258e7ba8268ced2e96747a6b01bdebaeaf24c8a2ce7ac9125",
                                     "tamanho":  851228
                                 }
+                  },
+                  {
+                      "id":  "nosferatu-blood",
+                      "nome":  "NOSFERATU: BLOOD OF THE DAMNED",
+                      "versao":  "1.2",
+                      "tag":  "demo-nosferatu-blood-v1.2",
+                      "arquivo":  "nosferatu-blood-demo-1.2.zip",
+                      "exe":  "NosferatuBloodOfTheDamned.exe",
+                      "plataforma":  "windows",
+                      "demo_tipo":  "build",
+                      "tamanho":  50914257,
+                      "sha256":  "ffb6d9a7acd7b905999ede1124c2318e2f651b703edb8a997861c6762c64d272",
+                      "categoria":  [
+                                        "acao",
+                                        "terror"
+                                    ],
+                      "novidades":  [
+                                        {
+                                            "versao":  "1.2",
+                                            "itens":  [
+                                                          "CONFIGURAÇÕES REFEITAS, em 8 abas que se clicam no alto (Vídeo, Áudio, Controles, Teclas, Botões, Jogabilidade, Acessibilidade, Idioma).",
+                                                          "Vídeo: Tela cheia, Janela sem bordas ou Janela, as resoluções que o seu monitor aceita, sincronia vertical, limite de quadros (30, 60, 120, 144 ou sem limite) e qualidade de Muito baixo a Ultra com as partes separadas: Texturas...",
+                                                          "TECLAS TROCÁVEIS (aba Teclas): escolha a tecla de cada ação; se ela já era de outra ação, as duas trocam e o jogo avisa. \"Restaurar padrão\" volta tudo, com confirmação. Tudo fica gravado ao sair e ao reabrir.",
+                                                          "Colisão revista no mundo inteiro: rolamento, esquiva, investida, forma de sombra e golpe carregado contra paredes e móveis, quedas e escadas em todas as regiões.",
+                                                          "Item que cai de inimigo encostado na parede ou na beira do vazio vai para um lugar onde dá para pegar.",
+                                                          "A luz das tochas e velas não atravessa mais as paredes (antes acendia o outro lado).",
+                                                          "Som atrás de parede sai abafado e mais baixo; o mesmo som não toca duas vezes por cima.",
+                                                          "Inimigos que perdem você de vista vão até o último lugar onde viram, procuram em volta e, sem achar, voltam; não seguem mais você através das paredes.",
+                                                          "Esquiva, rolamento e avanço dos golpes medem igual em 60 e em 144 quadros por segundo.",
+                                                          "Abrir pelo 4N Launcher: na primeira vez o jogo usa o idioma e a qualidade padrão escolhidos no launcher; depois vale sempre a sua escolha."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.1",
+                                            "itens":  [
+                                                          "Um personagem novo escondido no mundo, com diálogos opcionais e uma prova para ganhar a confiança dele.",
+                                                          "Com a confiança ganha, ele pode ajudar nas lutas contra os chefes.",
+                                                          "As suas escolhas mudam o que acontece mais para a frente.",
+                                                          "Sons, músicas e textos novos."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.0",
+                                            "itens":  [
+                                                          "A última região do mundo, com inimigos novos.",
+                                                          "O chefe final, com duas formas e música própria (as cenas podem ser puladas).",
+                                                          "Mais de um jeito de terminar, cada um com a sua cena e os créditos.",
+                                                          "Polimento: biblioteca mais clara, correntes e sons ajustados."
+                                                      ]
+                                        }
+                                    ],
+                      "midia":  {
+                                    "versao":  "1",
+                                    "tag":  "midia",
+                                    "arquivo":  "midia-nosferatu-blood-1.zip",
+                                    "sha256":  "d0fa7758f6e10e5035aa3a466df59ed3070c8e5e26e2049e13b8e08c8d5bbffd",
+                                    "tamanho":  766949
+                                }
                   }
               ],
     "launcher_versao":  "1.0.0",
