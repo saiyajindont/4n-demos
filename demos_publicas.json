@@ -461,6 +461,59 @@
                                     "sha256":  "cc9d7f39aceb611e489bb9dc0d3f78f96f93509f03d6f20effbe4fb0a7ffbf8e",
                                     "tamanho":  625787
                                 }
+                  },
+                  {
+                      "id":  "ir",
+                      "nome":  "INFINITE REALMS",
+                      "versao":  "0.3.4",
+                      "tag":  "demo-ir-v0.3.4",
+                      "arquivo":  "ir-demo-0.3.4.zip",
+                      "exe":  "InfiniteRealms.exe",
+                      "plataforma":  "windows",
+                      "demo_tipo":  "build",
+                      "tamanho":  156834312,
+                      "sha256":  "d91914fb8bc0e19494319ae8a17bdfb1ad05aaf5c33358fc38d74ed577e56e08",
+                      "categoria":  [
+                                        "mundo",
+                                        "multi"
+                                    ],
+                      "novidades":  [
+                                        {
+                                            "versao":  "0.3.4",
+                                            "itens":  [
+                                                          "Corrigido: depois de morrer, ao sair e abrir o mundo de novo, o jogo ficava preso em \"Erguendo as ilhas...\". Agora o mundo abre normalmente e o túmulo continua lá, com os seus itens.",
+                                                          "Corrigido: os túmulos vazios repetidos que a versão 0.3.3 deixava no mundo somem sozinhos ao abrir o mundo.",
+                                                          "Corrigido: ir para longe e voltar perto do túmulo não cria mais um segundo túmulo com os mesmos itens.",
+                                                          "Corrigido: andando pelo mundo perto de um túmulo, as construções daquela região às vezes não apareciam."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "0.3.3",
+                                            "itens":  [
+                                                          "Pesca com vara, âncora no barco, barco que pode ser consertado, ervas e poções, 6 joias e um expositor de itens.",
+                                                          "8 criaturas novas, um chefe regional novo e masmorras com decoração, armadilhas e passagens secretas.",
+                                                          "Animações novas de arco, besta, magia, golpes de uma e de duas mãos, machado, picareta e martelo.",
+                                                          "Multijogador: guardas, itens no chão, barco e música de combate iguais para todos os jogadores.",
+                                                          "Música própria para 4 chefes, música no menu e créditos novos.",
+                                                          "O jogo abre no idioma e na qualidade escolhidos no 4N Launcher (só na primeira vez).",
+                                                          "Mais leve: menos travadas na primeira vez que algo aparece na tela."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "0.3.0",
+                                            "itens":  [
+                                                          "Versão em desenvolvimento: sobrevivência em mundo aberto num arquipélago sem fim.",
+                                                          "Multijogador pela internet com código de sala (até 10 jogadores) ou pela rede local."
+                                                      ]
+                                        }
+                                    ],
+                      "midia":  {
+                                    "versao":  "1",
+                                    "tag":  "midia",
+                                    "arquivo":  "midia-ir-1.zip",
+                                    "sha256":  "d15024647738506e5063e5abd3d45111401b3eac4efe75f61fba0f9962bc00bc",
+                                    "tamanho":  1716598
+                                }
                   }
               ],
     "launcher_versao":  "1.0.0",
