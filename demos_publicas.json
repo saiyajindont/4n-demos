@@ -108,110 +108,6 @@
                                 }
                   },
                   {
-                      "id":  "gulkar",
-                      "nome":  "GUL\u0027KAR: O PRÍNCIPE DA GULA",
-                      "versao":  "0.7.0",
-                      "tag":  "demo-gulkar-v0.7.0",
-                      "arquivo":  "gulkar-demo-0.7.0.zip",
-                      "exe":  "GulKar.exe",
-                      "plataforma":  "windows",
-                      "demo_tipo":  "build",
-                      "tamanho":  277479302,
-                      "sha256":  "a4437e05ef390d888deb3389e8820f9cb8d8f654a9d4ac5cbc8c6e28caf7d163",
-                      "categoria":  [
-                                        "acao",
-                                        "estrategia"
-                                    ],
-                      "novidades":  [
-                                        {
-                                            "versao":  "0.7.0",
-                                            "itens":  [
-                                                          "Com o jogo em inglês, as falas da história agora são dubladas em inglês, com a mesma voz de cada personagem (377 de 380 falas; as três que não passaram na conferência continuam em português, com legenda em inglês).",
-                                                          "Fechar o jogo pelo X da janela agora salva antes de fechar (antes só salvava sozinho a cada 2 minutos ou pelo menu).",
-                                                          "A ordem \"Invadir território\" agora arromba o portão sozinha: as tropas não ficam mais paradas mirando inimigos em cima da muralha que elas não alcançam.",
-                                                          "Os generais foram conferidos item por item: trocar a arma, ligar e desligar habilidades e dar ordens pela aba Generais (Inventário \u003e Generais); em combate eles usam só as habilidades que estão ligadas."
-                                                      ]
-                                        },
-                                        {
-                                            "versao":  "0.6.0",
-                                            "itens":  [
-                                                          "Gul\u0027Kar foi refeito por dentro: antes os braços ficavam quase inteiros enfiados na barriga; agora ficam do lado de fora parado, andando e pulando, e com as armaduras vestidas.",
-                                                          "Curas em área de tropas não se somam mais umas às outras (chefes ficavam quase impossíveis de derrubar), e os chefes não podem mais ser puxados para longe do lugar deles.",
-                                                          "O príncipe começa com uma armadura simples de AÇO BÁSICO, com elmo comum.",
-                                                          "EQUIPAMENTO (Inventário \u003e Equipamento): 10 espaços - capacete, peitoral, ombreiras, braçadeiras, luvas, cintura, calças, botas, capa e armas. Dá para misturar peças de armaduras diferentes ou vestir uma inteira de uma vez.",
-                                                          "O peso da armadura conta: armadura pesada defende mais e segura golpes sem cambalear, mas deixa Gul\u0027Kar mais lento, a esquiva mais cara e o pulo mais baixo (de armadura de tanque, a aterrissagem empurra quem está perto).",
-                                                          "Três dimensões novas depois de Hrymhall: ASHKAR, O REINO DOS DRAGÕES; O VAZIO; e O REINO DOS DEUSES (o final da campanha). Os portais ficam abertos: Inventário \u003e Dimensões leva a qualquer dimensão já conquistada.",
-                                                          "Cooperativo opcional para até 4 jogadores (menu principal \u003e Cooperativo).",
-                                                          "Músicas novas de exploração, do castelo e dos dois generais.",
-                                                          "Gul\u0027Kar agora PULA (Alt ou J; no controle LB + LT).",
-                                                          "Bandeiras das cinco legiões para enfeitar o reino (modo construção).",
-                                                          "Abertura \"4N apresenta\" e créditos da equipe 4N.",
-                                                          "Salvamentos antigos continuam valendo: quem já jogava fica com a Armadura Negra vestida."
-                                                      ]
-                                        },
-                                        {
-                                            "versao":  "0.5.0",
-                                            "itens":  [
-                                                          "ENGRENÁRIA, O IMPÉRIO MECÂNICO (abre depois do Duque Vhalzor): cidades de bronze e vapor, autômatos, aranhas mecânicas, tanques de engrenagens e dirigíveis.",
-                                                          "HRYMHALL, O MUNDO DOS GIGANTES (abre depois de Calculix): montanhas de neve e salões do tamanho de catedrais; aqui Gul\u0027Kar parece pequeno.",
-                                                          "16 tropas novas, 12 missões novas e mais 59 falas dubladas.",
-                                                          "Regiões do tipo covil (minas e tocas) das dimensões novas ficaram mais justas.",
-                                                          "Corrigido um aviso de memória ao fechar o jogo."
-                                                      ]
-                                        },
-                                        {
-                                            "versao":  "0.4.0",
-                                            "itens":  [
-                                                          "SYLVAREN, A FLORESTA DOS ANTIGOS (abre depois do Rei Aldric): árvores do tamanho de torres, névoa verde e um povo de casca e seiva. Chefe: a Mãe-Raiz, árvore colossal de três fases.",
-                                                          "VHEL, O REINO DOS MORTOS (abre depois da Mãe-Raiz): cemitérios sem fim, rio de almas e os Silenciosos de outra coroa. Chefe: Morwen, a Rainha Pálida, que acha Gul\u0027Kar um amador e solta o próprio espectro gigante na última fase.",
-                                                          "BRASA, O INFERNO CARMESIM (abre depois de Morwen): lava, correntes, uma catedral de cabeça para baixo e demônios burocratas. Chefe: o Duque Vhalzor, Contador da Danação, que quer cobrar impostos de você.",
-                                                          "24 tropas novas (oito por dimensão) e 18 missões novas.",
-                                                          "Todo chefe vencido agora tem uma escolha: queimar ou poupar a Mãe-Raiz, absorver ou aprisionar Morwen, fazer Vhalzor de tesoureiro ou jogá-lo na lava. Algumas escolhas trazem tropas inimigas para a sua legião.",
-                                                          "Estilos de arquitetura: no modo construção (tecla de estilo), muralhas, portões, torres e quartéis podem ser erguidos no estilo de cada dimensão conquistada.",
-                                                          "Estruturas necromânticas (depois de Morwen): Ossário, Fonte de Almas e Torre de Crânios.",
-                                                          "Cerco mais esperto: as tropas concentram o ataque num ponto da muralha e, depois de arrombar, vão direto ao coração.",
-                                                          "Mais 90 falas dubladas."
-                                                      ]
-                                        },
-                                        {
-                                            "versao":  "0.3.0",
-                                            "itens":  [
-                                                          "Nova dimensão: VALDORA, O REINO DOS HOMENS, a terra natal de Gul\u0027Kar.",
-                                                          "Oito tropas novas de Valdora (milicianos, soldados, besteiros, piqueiros, paladinos, inquisidores, monges e cavalaria).",
-                                                          "Chefe novo: o Rei Aldric, o tio que deserdou Gul\u0027Kar, com três fases (monta o cavalo de guerra) e uma escolha no fim: exilar, prender ou fazer dele o bobo da corte.",
-                                                          "Seis missões novas e mais 34 falas dubladas. A legião que está seguindo você atravessa o portal junto.",
-                                                          "Mapa, terreno, clima, cidades e o salvamento agora valem para várias dimensões (as próximas virão nas atualizações)."
-                                                      ]
-                                        },
-                                        {
-                                            "versao":  "0.2.0",
-                                            "itens":  [
-                                                          "Vozes: as 118 falas da história e dos personagens agora são faladas (Gul\u0027Kar, os dois generais, Mogrukh e os goblins).",
-                                                          "Inglês: o jogo inteiro (menus, interface, missões e legendas) em inglês, com logo próprio. Opções \u003e Jogo \u003e Idioma.",
-                                                          "Batalhas grandes mais lisas: corrigido o defeito que fazia a memória encher e esvaziar dezenas de vezes por segundo com muitas tropas (até 60% mais quadros por segundo em batalha).",
-                                                          "Músicas novas no menu, nas batalhas e nos chefes."
-                                                      ]
-                                        },
-                                        {
-                                            "versao":  "0.1.0",
-                                            "itens":  [
-                                                          "Primeira versão: Gul\u0027Kar, 20 armas colossais e 12 habilidades",
-                                                          "Legiões de mortos-vivos com 10 ordens e 7 formações",
-                                                          "Urgath com 10 regiões, 3 chefes e o Rei dos Goblins",
-                                                          "Reino que cresce de castelo a palácio",
-                                                          "Campanha, conquista, cerco, defesa, sobrevivência e sandbox"
-                                                      ]
-                                        }
-                                    ],
-                      "midia":  {
-                                    "versao":  "1",
-                                    "tag":  "midia",
-                                    "arquivo":  "midia-gulkar-1.zip",
-                                    "sha256":  "5a76d38a0ea5a3f2fd80971aecfe45d24dfb890a72e1df26bdb0c64699c2f4ab",
-                                    "tamanho":  1358295
-                                }
-                  },
-                  {
                       "id":  "eternalwar",
                       "nome":  "ASMODEUS \u0026 AMADEUS: ETERNAL WAR",
                       "versao":  "1.2.0",
@@ -352,6 +248,117 @@
                                     "arquivo":  "midia-astroapes-1.zip",
                                     "sha256":  "997476522b4d841e1f96a9a14f74dfb6afbd2c5522104d1189593486e9c2031e",
                                     "tamanho":  1622197
+                                }
+                  },
+                  {
+                      "id":  "gulkar",
+                      "nome":  "GUL\u0027KAR: O PRÍNCIPE DA GULA",
+                      "versao":  "1.0.0",
+                      "tag":  "demo-gulkar-v1.0.0",
+                      "arquivo":  "gulkar-demo-1.0.0.zip",
+                      "exe":  "GulKar.exe",
+                      "plataforma":  "windows",
+                      "demo_tipo":  "build",
+                      "tamanho":  277475835,
+                      "sha256":  "c9a51e2e3182253d7ef183dbf95db83caa9dc8d43fcdafb30613f5686d823f15",
+                      "categoria":  [
+                                        "acao",
+                                        "estrategia"
+                                    ],
+                      "novidades":  [
+                                        {
+                                            "versao":  "1.0.0",
+                                            "itens":  [
+                                                          "Os braços de Gul\u0027Kar agora ficam do lado de fora do corpo muito mais vezes: correndo, na guarda, na esquiva, nos golpes de todas as armas e nas habilidades, o braço, a braçadeira e a manopla são afastados da barriga e do peito...",
+                                                          "Ainda em ajuste: em alguns golpes que cruzam o corpo, o braço passa rente ao peito por um instante."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "0.7.0",
+                                            "itens":  [
+                                                          "Com o jogo em inglês, as falas da história agora são dubladas em inglês, com a mesma voz de cada personagem (377 de 380 falas; as três que não passaram na conferência continuam em português, com legenda em inglês).",
+                                                          "Fechar o jogo pelo X da janela agora salva antes de fechar (antes só salvava sozinho a cada 2 minutos ou pelo menu).",
+                                                          "A ordem \"Invadir território\" agora arromba o portão sozinha: as tropas não ficam mais paradas mirando inimigos em cima da muralha que elas não alcançam.",
+                                                          "Os generais foram conferidos item por item: trocar a arma, ligar e desligar habilidades e dar ordens pela aba Generais (Inventário \u003e Generais); em combate eles usam só as habilidades que estão ligadas."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "0.6.0",
+                                            "itens":  [
+                                                          "Gul\u0027Kar foi refeito por dentro: antes os braços ficavam quase inteiros enfiados na barriga; agora ficam do lado de fora parado, andando e pulando, e com as armaduras vestidas.",
+                                                          "Curas em área de tropas não se somam mais umas às outras (chefes ficavam quase impossíveis de derrubar), e os chefes não podem mais ser puxados para longe do lugar deles.",
+                                                          "O príncipe começa com uma armadura simples de AÇO BÁSICO, com elmo comum.",
+                                                          "EQUIPAMENTO (Inventário \u003e Equipamento): 10 espaços - capacete, peitoral, ombreiras, braçadeiras, luvas, cintura, calças, botas, capa e armas. Dá para misturar peças de armaduras diferentes ou vestir uma inteira de uma vez.",
+                                                          "O peso da armadura conta: armadura pesada defende mais e segura golpes sem cambalear, mas deixa Gul\u0027Kar mais lento, a esquiva mais cara e o pulo mais baixo (de armadura de tanque, a aterrissagem empurra quem está perto).",
+                                                          "Três dimensões novas depois de Hrymhall: ASHKAR, O REINO DOS DRAGÕES; O VAZIO; e O REINO DOS DEUSES (o final da campanha). Os portais ficam abertos: Inventário \u003e Dimensões leva a qualquer dimensão já conquistada.",
+                                                          "Cooperativo opcional para até 4 jogadores (menu principal \u003e Cooperativo).",
+                                                          "Músicas novas de exploração, do castelo e dos dois generais.",
+                                                          "Gul\u0027Kar agora PULA (Alt ou J; no controle LB + LT).",
+                                                          "Bandeiras das cinco legiões para enfeitar o reino (modo construção).",
+                                                          "Abertura \"4N apresenta\" e créditos da equipe 4N.",
+                                                          "Salvamentos antigos continuam valendo: quem já jogava fica com a Armadura Negra vestida."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "0.5.0",
+                                            "itens":  [
+                                                          "ENGRENÁRIA, O IMPÉRIO MECÂNICO (abre depois do Duque Vhalzor): cidades de bronze e vapor, autômatos, aranhas mecânicas, tanques de engrenagens e dirigíveis.",
+                                                          "HRYMHALL, O MUNDO DOS GIGANTES (abre depois de Calculix): montanhas de neve e salões do tamanho de catedrais; aqui Gul\u0027Kar parece pequeno.",
+                                                          "16 tropas novas, 12 missões novas e mais 59 falas dubladas.",
+                                                          "Regiões do tipo covil (minas e tocas) das dimensões novas ficaram mais justas.",
+                                                          "Corrigido um aviso de memória ao fechar o jogo."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "0.4.0",
+                                            "itens":  [
+                                                          "SYLVAREN, A FLORESTA DOS ANTIGOS (abre depois do Rei Aldric): árvores do tamanho de torres, névoa verde e um povo de casca e seiva. Chefe: a Mãe-Raiz, árvore colossal de três fases.",
+                                                          "VHEL, O REINO DOS MORTOS (abre depois da Mãe-Raiz): cemitérios sem fim, rio de almas e os Silenciosos de outra coroa. Chefe: Morwen, a Rainha Pálida, que acha Gul\u0027Kar um amador e solta o próprio espectro gigante na última fase.",
+                                                          "BRASA, O INFERNO CARMESIM (abre depois de Morwen): lava, correntes, uma catedral de cabeça para baixo e demônios burocratas. Chefe: o Duque Vhalzor, Contador da Danação, que quer cobrar impostos de você.",
+                                                          "24 tropas novas (oito por dimensão) e 18 missões novas.",
+                                                          "Todo chefe vencido agora tem uma escolha: queimar ou poupar a Mãe-Raiz, absorver ou aprisionar Morwen, fazer Vhalzor de tesoureiro ou jogá-lo na lava. Algumas escolhas trazem tropas inimigas para a sua legião.",
+                                                          "Estilos de arquitetura: no modo construção (tecla de estilo), muralhas, portões, torres e quartéis podem ser erguidos no estilo de cada dimensão conquistada.",
+                                                          "Estruturas necromânticas (depois de Morwen): Ossário, Fonte de Almas e Torre de Crânios.",
+                                                          "Cerco mais esperto: as tropas concentram o ataque num ponto da muralha e, depois de arrombar, vão direto ao coração.",
+                                                          "Mais 90 falas dubladas."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "0.3.0",
+                                            "itens":  [
+                                                          "Nova dimensão: VALDORA, O REINO DOS HOMENS, a terra natal de Gul\u0027Kar.",
+                                                          "Oito tropas novas de Valdora (milicianos, soldados, besteiros, piqueiros, paladinos, inquisidores, monges e cavalaria).",
+                                                          "Chefe novo: o Rei Aldric, o tio que deserdou Gul\u0027Kar, com três fases (monta o cavalo de guerra) e uma escolha no fim: exilar, prender ou fazer dele o bobo da corte.",
+                                                          "Seis missões novas e mais 34 falas dubladas. A legião que está seguindo você atravessa o portal junto.",
+                                                          "Mapa, terreno, clima, cidades e o salvamento agora valem para várias dimensões (as próximas virão nas atualizações)."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "0.2.0",
+                                            "itens":  [
+                                                          "Vozes: as 118 falas da história e dos personagens agora são faladas (Gul\u0027Kar, os dois generais, Mogrukh e os goblins).",
+                                                          "Inglês: o jogo inteiro (menus, interface, missões e legendas) em inglês, com logo próprio. Opções \u003e Jogo \u003e Idioma.",
+                                                          "Batalhas grandes mais lisas: corrigido o defeito que fazia a memória encher e esvaziar dezenas de vezes por segundo com muitas tropas (até 60% mais quadros por segundo em batalha).",
+                                                          "Músicas novas no menu, nas batalhas e nos chefes."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "0.1.0",
+                                            "itens":  [
+                                                          "Primeira versão: Gul\u0027Kar, 20 armas colossais e 12 habilidades",
+                                                          "Legiões de mortos-vivos com 10 ordens e 7 formações",
+                                                          "Urgath com 10 regiões, 3 chefes e o Rei dos Goblins",
+                                                          "Reino que cresce de castelo a palácio",
+                                                          "Campanha, conquista, cerco, defesa, sobrevivência e sandbox"
+                                                      ]
+                                        }
+                                    ],
+                      "midia":  {
+                                    "versao":  "1",
+                                    "tag":  "midia",
+                                    "arquivo":  "midia-gulkar-1.zip",
+                                    "sha256":  "5a76d38a0ea5a3f2fd80971aecfe45d24dfb890a72e1df26bdb0c64699c2f4ab",
+                                    "tamanho":  1358295
                                 }
                   }
               ],
