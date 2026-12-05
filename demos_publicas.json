@@ -210,6 +210,78 @@
                                     "sha256":  "5a76d38a0ea5a3f2fd80971aecfe45d24dfb890a72e1df26bdb0c64699c2f4ab",
                                     "tamanho":  1358295
                                 }
+                  },
+                  {
+                      "id":  "eternalwar",
+                      "nome":  "ASMODEUS \u0026 AMADEUS: ETERNAL WAR",
+                      "versao":  "1.2.0",
+                      "tag":  "demo-eternalwar-v1.2.0",
+                      "arquivo":  "eternalwar-demo-1.2.0.zip",
+                      "exe":  "EternalWar.exe",
+                      "plataforma":  "windows",
+                      "demo_tipo":  "build",
+                      "tamanho":  1322550143,
+                      "sha256":  "7290c1e368682cdbb12addaa03b43e52fdac9b37d9c8bbc4b3b641020c6b7c71",
+                      "categoria":  [
+                                        "rpg",
+                                        "acao",
+                                        "multi"
+                                    ],
+                      "novidades":  [
+                                        {
+                                            "versao":  "1.2.0",
+                                            "itens":  [
+                                                          "Constelação: uma árvore grande de 90 estrelas, nova aba ao lado dos Talentos.",
+                                                          "Pedras de Eco: encaixe pedras em cada espaço da barra de habilidades (1 engaste no nível 8, 2 no nível 24).",
+                                                          "Brasas da Forja: cinco brasas novas no ferreiro para refazer atributos, acrescentar um, refazer só os valores, apostar (Brasa Negra) ou transformar Raro em Épico.",
+                                                          "Mapas da Guerra (do nível 40): fim de jogo que não acaba. Cada mapa abre uma masmorra com nível e maldições próprias; mais maldições, mais saque. O chefe devolve mapas novos, às vezes de nível mais alto.",
+                                                          "Duas maldições novas nas fendas e mapas: Couro de Pedra e Carne Teimosa.",
+                                                          "Salvamentos da 1.1 continuam valendo. O cooperativo só junta jogadores na 1.2."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.1.0",
+                                            "itens":  [
+                                                          "Sem paredes invisíveis: todos os obstáculos dos cenários foram revistos. Árvore, pedra e coluna só bloqueiam onde existem de verdade, e a beira das áreas agora é um barranco ou uma fila de pedras que você vê.",
+                                                          "Animações mais firmes: braços e mãos não atravessam mais o corpo, joelhos não se cruzam, e armadura, saia e correntes dobram como peça (antes esticavam como massinha). O Ogro Devorador não estica mais a pele das coxas ao correr.",
+                                                          "O Ciclope e o Tirano Ciclope agora têm um olho só, de verdade, no meio do rosto.",
+                                                          "Pulo: tecla F (ou apertar a alavanca esquerda do controle). Dá para pular por cima das armadilhas do chão.",
+                                                          "F8 mostra as caixas de colisão do cenário (verde = bate com o desenho), para conferir.",
+                                                          "O 4N Launcher já escolhe o idioma e a qualidade gráfica na primeira vez que o jogo abre.",
+                                                          "Os ataques básicos de longe do Bruxo e do Rato foram conferidos de novo.",
+                                                          "Golias de Ossos mais forte no começo: armadura maior, bate mais forte e recupera um pouco de vida a cada inimigo que derruba.",
+                                                          "Cair no meio de uma emboscada não deixa mais a sala trancada: ao voltar, a grade está aberta e a luta recomeça quando você entra de novo.",
+                                                          "Salvamentos da 1.0 continuam valendo. O cooperativo só junta jogadores na 1.1."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.0.0",
+                                            "itens":  [
+                                                          "Trilha sonora completa: músicas por região, cidade, combate, evento e chefe.",
+                                                          "Todos os inimigos, chefes, bichos, armas e construções com o modelo definitivo.",
+                                                          "Região nova de fim de jogo, a Terra de Ninguém, com frentes de guerra e tropa aliada lutando junto.",
+                                                          "Recursos para colher, equipamento com o tema da região e estações que mudam as fendas.",
+                                                          "Itens lendários brilham no herói e mudam a cor do rastro da arma.",
+                                                          "No cooperativo, o objetivo do evento, a caravana e os focos do ritual aparecem para todos."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "0.9.0",
+                                            "itens":  [
+                                                          "Primeira versão para jogar: 18 classes, duas campanhas, 14 regiões, 28 masmorras e 29 chefes.",
+                                                          "Cooperativo online de até 4 jogadores por código, sem abrir porta.",
+                                                          "Cinco modos de desafio: fendas, arena, maratona de chefes, cripta do dia e provações.",
+                                                          "Ainda chegando: músicas e o modelo próprio de alguns inimigos, chefes e construções (por enquanto usam um modelo parecido, ou a construção não aparece)."
+                                                      ]
+                                        }
+                                    ],
+                      "midia":  {
+                                    "versao":  "1",
+                                    "tag":  "midia",
+                                    "arquivo":  "midia-eternalwar-1.zip",
+                                    "sha256":  "4dda4b27e81db37a444bf18d137f80ea6e7892742dd4257eb6fc08cc63be71a3",
+                                    "tamanho":  1067416
+                                }
                   }
               ],
     "launcher_versao":  "1.0.0",
