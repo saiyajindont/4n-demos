@@ -401,6 +401,66 @@
                                     "sha256":  "962468ab421d189d9dc9e2f4b5ab8851f6eb30fc5a3c0fdee802836f22d80ea4",
                                     "tamanho":  1001471
                                 }
+                  },
+                  {
+                      "id":  "grump",
+                      "nome":  "THE GRUMP",
+                      "versao":  "1.0.6",
+                      "tag":  "demo-grump-v1.0.6",
+                      "arquivo":  "grump-demo-1.0.6.zip",
+                      "exe":  "TheGrump.exe",
+                      "plataforma":  "windows",
+                      "demo_tipo":  "build",
+                      "tamanho":  259842618,
+                      "sha256":  "d10ab206f7613ce640e60a92639cea7f7de13d381d40b667bc7a9a18358cc9a9",
+                      "categoria":  [
+                                        "terror"
+                                    ],
+                      "novidades":  [
+                                        {
+                                            "versao":  "1.0.6",
+                                            "itens":  [
+                                                          "Aberto pelo 4N Launcher, o jogo usa o idioma e a qualidade gráfica escolhidos lá na primeira vez. Depois vale a escolha feita no jogo.",
+                                                          "Aberto pelo 4N Launcher, o jogo continua trazendo o save e as opções das versões antigas.",
+                                                          "(1.0.5) O mouse do PC voltou a funcionar em todos os menus."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.0.5",
+                                            "itens":  [
+                                                          "Opções novas, em abas: VÍDEO, ÁUDIO, CONTROLES, JOGO, ACESSIBILIDADE e IDIOMA.",
+                                                          "Barras de verdade: clique em qualquer ponto da barra ou arraste com o mouse; setas, A/D e o controle também ajustam. O valor aparece ao lado e fica salvo.",
+                                                          "Vídeo completo: modo de tela (tela cheia, janela ou janela sem bordas), sincronia vertical, limite de quadros (30, 60, 120, 144 ou sem limite), texturas, sombras, iluminação e pós-processamento separados e campo de visão.",
+                                                          "Trocar a resolução ou o modo de tela pergunta \"Manter?\" e volta sozinho em 10 segundos se você não confirmar.",
+                                                          "RESTAURAR PADRÃO, com confirmação.",
+                                                          "Acessibilidade: legendas das falas (e o tamanho delas), tremor de câmera e reduzir luzes piscando.",
+                                                          "Noite mais escura e tensa: menos claridade nas ruas, nas casas e na fábrica, sem chegar ao escuro total.",
+                                                          "Cenário revisado: itens no lugar certo e sempre alcançáveis, enfeites presos, nada atravessando parede ou móvel, sem buracos no telhado.",
+                                                          "Som: as paredes abafam o que está do outro lado, a troca de ambiente é suave e entraram sons que faltavam (respiração, lanterna)."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.0.4",
+                                            "itens":  [
+                                                          "Opções novas, em abas: VÍDEO, ÁUDIO, CONTROLES, JOGO, ACESSIBILIDADE e IDIOMA.",
+                                                          "Barras de verdade: clique em qualquer ponto da barra ou arraste com o mouse; setas, A/D e o controle também ajustam. O valor aparece ao lado e fica salvo.",
+                                                          "Vídeo completo: modo de tela (tela cheia, janela ou janela sem bordas), sincronia vertical, limite de quadros (30, 60, 120, 144 ou sem limite), texturas, sombras, iluminação e pós-processamento separados e campo de visão.",
+                                                          "Trocar a resolução ou o modo de tela pergunta \"Manter?\" e volta sozinho em 10 segundos se você não confirmar.",
+                                                          "RESTAURAR PADRÃO, com confirmação.",
+                                                          "Acessibilidade: legendas das falas (e o tamanho delas), tremor de câmera e reduzir luzes piscando.",
+                                                          "Noite mais escura e tensa: menos claridade nas ruas, nas casas e na fábrica, sem chegar ao escuro total.",
+                                                          "Cenário revisado: itens no lugar certo e sempre alcançáveis, enfeites presos, nada atravessando parede ou móvel, sem buracos no telhado.",
+                                                          "Som: as paredes abafam o que está do outro lado, a troca de ambiente é suave e entraram sons que faltavam (respiração, lanterna)."
+                                                      ]
+                                        }
+                                    ],
+                      "midia":  {
+                                    "versao":  "1",
+                                    "tag":  "midia",
+                                    "arquivo":  "midia-grump-1.zip",
+                                    "sha256":  "cc9d7f39aceb611e489bb9dc0d3f78f96f93509f03d6f20effbe4fb0a7ffbf8e",
+                                    "tamanho":  625787
+                                }
                   }
               ],
     "launcher_versao":  "1.0.0",
