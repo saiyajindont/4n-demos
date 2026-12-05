@@ -110,19 +110,28 @@
                   {
                       "id":  "gulkar",
                       "nome":  "GUL\u0027KAR: O PRÍNCIPE DA GULA",
-                      "versao":  "0.6.0",
-                      "tag":  "demo-gulkar-v0.6.0",
-                      "arquivo":  "gulkar-demo-0.6.0.zip",
+                      "versao":  "0.7.0",
+                      "tag":  "demo-gulkar-v0.7.0",
+                      "arquivo":  "gulkar-demo-0.7.0.zip",
                       "exe":  "GulKar.exe",
                       "plataforma":  "windows",
                       "demo_tipo":  "build",
-                      "tamanho":  275513585,
-                      "sha256":  "bc848971e87e5302d6345d0352a6f3fa001fded8610c21819d93baa693a504ca",
+                      "tamanho":  277479302,
+                      "sha256":  "a4437e05ef390d888deb3389e8820f9cb8d8f654a9d4ac5cbc8c6e28caf7d163",
                       "categoria":  [
                                         "acao",
                                         "estrategia"
                                     ],
                       "novidades":  [
+                                        {
+                                            "versao":  "0.7.0",
+                                            "itens":  [
+                                                          "Com o jogo em inglês, as falas da história agora são dubladas em inglês, com a mesma voz de cada personagem (377 de 380 falas; as três que não passaram na conferência continuam em português, com legenda em inglês).",
+                                                          "Fechar o jogo pelo X da janela agora salva antes de fechar (antes só salvava sozinho a cada 2 minutos ou pelo menu).",
+                                                          "A ordem \"Invadir território\" agora arromba o portão sozinha: as tropas não ficam mais paradas mirando inimigos em cima da muralha que elas não alcançam.",
+                                                          "Os generais foram conferidos item por item: trocar a arma, ligar e desligar habilidades e dar ordens pela aba Generais (Inventário \u003e Generais); em combate eles usam só as habilidades que estão ligadas."
+                                                      ]
+                                        },
                                         {
                                             "versao":  "0.6.0",
                                             "itens":  [
