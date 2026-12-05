@@ -1,10 +1,64 @@
 {
     "completo":  "https://4kingz.itch.io",
     "jogos":  [
-
+                  {
+                      "id":  "neighbor",
+                      "nome":  "THE NEIGHBOR",
+                      "versao":  "1.1.5",
+                      "tag":  "demo-neighbor-v1.1.5",
+                      "arquivo":  "neighbor-demo-1.1.5.zip",
+                      "exe":  "TheNeighbor.exe",
+                      "plataforma":  "windows",
+                      "demo_tipo":  "build",
+                      "tamanho":  103543743,
+                      "sha256":  "d7fc0733a6e6619250cfa05748cd210422544b957e65093cdaa6bdf9fd10caa2",
+                      "categoria":  [
+                                        "terror"
+                                    ],
+                      "novidades":  [
+                                        {
+                                            "versao":  "1.1.5",
+                                            "itens":  [
+                                                          "O vizinho não fica mais preso num canto sem saída depois de trocar de andar: ele sempre acha o caminho de volta para a casa e para você.",
+                                                          "Olhando pelas aberturas que passam por vários andares, agora aparecem os andares de verdade, e não um buraco vazio no lugar deles.",
+                                                          "As sombras das lâmpadas, da lanterna e do luar agora caem no lugar certo. Antes a sombra de um móvel podia aparecer solta no chão, do outro lado da lâmpada (a mancha escura ao lado do sofá da sala).",
+                                                          "Quem abre o jogo pelo 4N Launcher já começa no idioma e na qualidade gráfica escolhidos lá (só na primeira vez; depois vale o que você escolher no jogo). O save das versões antigas continua vindo junto normalmente."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.1.4",
+                                            "itens":  [
+                                                          "Configurações refeitas, em abas (Vídeo, Áudio, Controles, Jogabilidade, Acessibilidade e Idioma).",
+                                                          "Vídeo completo: resolução, tela cheia, janela ou janela sem bordas, V-Sync, limite de quadros (30, 60, 120, 144 ou sem limite) e, além da qualidade geral, texturas, sombras, iluminação e pós-processamento separados.",
+                                                          "Trocar a resolução ou o modo de tela pergunta se você quer manter; sem resposta, volta sozinho em 10 segundos. Há também \"Restaurar padrão\", com confirmação.",
+                                                          "Todos os menus andam só com o teclado (setas, Enter e Esc), além do mouse e do controle. Q e E (ou LB e RB) trocam a aba.",
+                                                          "Casa mais bonita: texturas mais nítidas, as lâmpadas agora fazem sombra dos móveis e de quem passa, sanca no teto, lambri nas salas e corredores, retratos e relógios novos e cores mais vivas.",
+                                                          "Itens importantes nunca ficam num lugar impossível: o que está numa gaveta, pote ou caixa aberta se pega mirando direto, e um item jogado ou solto que caia onde não dá para alcançar volta para o chão mais perto.",
+                                                          "O vizinho não perde mais a perseguição por causa de uma porta e não fica preso andando contra a parede.",
+                                                          "Sons de aparelhos, passos e grilos não ficam mais tocando baixinho pelo mapa inteiro, o que está atrás da parede soa mais abafado e nenhum som toca repetido.",
+                                                          "Novas opções: tamanho das legendas, clarões e lâmpadas piscando mais fracos, granulado do filme, balanço da câmera, ponto de mira e mostrar o objetivo.",
+                                                          "Pequenos acertos: uma cama e duas cercas que entravam na parede e uma luz que atravessava uma parede."
+                                                      ]
+                                        }
+                                    ],
+                      "midia":  {
+                                    "versao":  "1",
+                                    "tag":  "midia",
+                                    "arquivo":  "midia-neighbor-1.zip",
+                                    "sha256":  "bc8758bca6fe2ea258e7ba8268ced2e96747a6b01bdebaeaf24c8a2ce7ac9125",
+                                    "tamanho":  851228
+                                }
+                  }
               ],
     "launcher_versao":  "1.0.0",
     "launcher_tag":  "launcher",
     "launcher_arquivo":  "4N-Demos.exe",
-    "launcher_sha256":  "af4daa067c63f414ce3faf3cc3ff5331c4e0a40199fd040b91708b14e3192984"
+    "launcher_sha256":  "af4daa067c63f414ce3faf3cc3ff5331c4e0a40199fd040b91708b14e3192984",
+    "midia":  {
+                  "versao":  "1",
+                  "tag":  "midia",
+                  "arquivo":  "midia-4n-1.zip",
+                  "sha256":  "99779ecb913d9e393d19f90b7b8053962b6bef0265711ab2bf5f1f9815b68288",
+                  "tamanho":  290829
+              }
 }
