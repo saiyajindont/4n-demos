@@ -282,6 +282,77 @@
                                     "sha256":  "4dda4b27e81db37a444bf18d137f80ea6e7892742dd4257eb6fc08cc63be71a3",
                                     "tamanho":  1067416
                                 }
+                  },
+                  {
+                      "id":  "astroapes",
+                      "nome":  "ASTRO APES: WAR OF THE WORLDS",
+                      "versao":  "1.1.2",
+                      "tag":  "demo-astroapes-v1.1.2",
+                      "arquivo":  "astroapes-demo-1.1.2.zip",
+                      "exe":  "AstroApes.exe",
+                      "plataforma":  "windows",
+                      "demo_tipo":  "build",
+                      "tamanho":  136120440,
+                      "sha256":  "435f10c444f321b6746a6ca00e354425c5c27ab5d31fd120c9907cc0297971f1",
+                      "categoria":  [
+                                        "acao",
+                                        "multi"
+                                    ],
+                      "novidades":  [
+                                        {
+                                            "versao":  "1.1.2",
+                                            "itens":  [
+                                                          "Preparado para a demo gratuita no 4N Demos (o começo do jogo, para experimentar). O jogo completo continua igual."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.1.1",
+                                            "itens":  [
+                                                          "Pés firmes no chão: os aliens, as tropas de várias patas e o Zunido não escorregam mais ao se mover rápido e ao correr."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.1.0",
+                                            "itens":  [
+                                                          "Personagem novo: Pipo Cometa, menino cadete com mochila-foguete (lado dos macacos, já liberado).",
+                                                          "Tiros mais vivos: cápsulas saem da arma na hora do disparo, quicam, rolam e somem (só armas de bala; a escopeta solta o cartucho ao bombear e o revólver solta tudo na recarga).",
+                                                          "Armas de energia, fogo, gelo, ácido, explosivas e orgânicas têm clarão próprio, sem cápsula. A bala agora aparece voando até o alvo.",
+                                                          "Menos travadas no combate: bem menos lixo de memória e tudo que aparece na luta é preparado antes da partida.",
+                                                          "Passos mais firmes ao andar e correr, animação de chegada ao reaparecer e gesto nas habilidades que não tinham.",
+                                                          "Aberto pelo 4N Launcher, o jogo usa o idioma e a qualidade gráfica escolhidos lá na primeira vez (a escolha feita no jogo continua valendo)."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.0.2",
+                                            "itens":  [
+                                                          "Trilha musical nova, feita por IA local (ACE-Step 1.5, licença MIT): 14 músicas, uma para cada momento."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.0.1",
+                                            "itens":  [
+                                                          "Chefes Mãe-Flor e Mente-Colmeia reequilibrados.",
+                                                          "Bocas das tropas aliens abrem por inteiro ao atacar."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.0.0",
+                                            "itens":  [
+                                                          "Primeira versao",
+                                                          "Duas campanhas de 10 missoes",
+                                                          "Ops de 5, 10 ou infinitas ondas",
+                                                          "Co-op para 4 por codigo",
+                                                          "10 idiomas"
+                                                      ]
+                                        }
+                                    ],
+                      "midia":  {
+                                    "versao":  "1",
+                                    "tag":  "midia",
+                                    "arquivo":  "midia-astroapes-1.zip",
+                                    "sha256":  "997476522b4d841e1f96a9a14f74dfb6afbd2c5522104d1189593486e9c2031e",
+                                    "tamanho":  1622197
+                                }
                   }
               ],
     "launcher_versao":  "1.0.0",
