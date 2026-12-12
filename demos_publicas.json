@@ -516,10 +516,10 @@
                                 }
                   }
               ],
-    "launcher_versao":  "1.0.0",
+    "launcher_versao":  "1.0.1",
     "launcher_tag":  "launcher",
     "launcher_arquivo":  "4N-Demos.exe",
-    "launcher_sha256":  "af4daa067c63f414ce3faf3cc3ff5331c4e0a40199fd040b91708b14e3192984",
+    "launcher_sha256":  "22cc49d275629cad709338fe9b8af2eb36213e2259e9de01be4e9ad5492e6809",
     "midia":  {
                   "versao":  "1",
                   "tag":  "midia",
