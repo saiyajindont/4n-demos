@@ -514,6 +514,106 @@
                                     "sha256":  "5a76d38a0ea5a3f2fd80971aecfe45d24dfb890a72e1df26bdb0c64699c2f4ab",
                                     "tamanho":  1358295
                                 }
+                  },
+                  {
+                      "id":  "asmodeus",
+                      "nome":  "ASMODEUS \u0026 AMADEUS",
+                      "versao":  "2.0.2",
+                      "tag":  "demo-asmodeus-v2.0.2",
+                      "arquivo":  "asmodeus-demo-2.0.2.zip",
+                      "exe":  "AsmodeusAmadeus.exe",
+                      "plataforma":  "windows",
+                      "demo_tipo":  "build",
+                      "tamanho":  70547209,
+                      "sha256":  "58a43d0873622357deb0d167e3884b72095475e536fa142c5090d0d53539a641",
+                      "categoria":  [
+                                        "multi",
+                                        "acao"
+                                    ],
+                      "novidades":  [
+                                        {
+                                            "versao":  "2.0.2",
+                                            "itens":  [
+                                                          "Trocar teclas e botões: em Opções \u003e Teclado e mouse e Opções \u003e Controle, todas as ações (andar, pular, esquiva, interagir, correr, atributos, pausa e as da tela de cartas) podem ir para outra tecla, botão do mouse ou botão do...",
+                                                          "Ícones desenhados dos botões do controle (Xbox, PlayStation, Nintendo e genérico) nas dicas da tela, no lugar das letras.",
+                                                          "Heroína nova em Asmodeus: La Llorona, a fantasma chorosa do folclore mexicano. O lamento dela sai em cone, machuca e deixa a horda lenta; as lágrimas caem do céu e viram poças d\u0027água frias. Tem evolução, voz e retrato próprios.",
+                                                          "Cooperativo: o golpe da horda agora aparece animado também na tela dos convidados.",
+                                                          "Bobos da Corte: subindo vários níveis de uma vez, os avisos de clone não se empilham mais (uma faixa só, com a contagem)."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "2.0.1",
+                                            "itens":  [
+                                                          "Golias de Ossos refeito: agora é um gigante de ossos montado em blocos (estilo voxel), bem maior (cerca de 3,7 m), com crânio quadrado de olhos verdes acesos, chifres em degrau, costelas com um coração roxo brilhando, ombreiras e..."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "2.0",
+                                            "itens":  [
+                                                          "30 heróis novos (agora 34 em Asmodeus e 38 em Amadeus), cada um com arma, ataques, evolução, voz e retrato próprios: Anjo Negro e Anjo Branco (planam segurando o pulo), Pé Grande, Bobo da Corte e Bobo da Corte Demoníaco...",
+                                                          "Chefes novos com dois poderes cada: Dragão Abissal (sopro e rasante), Colosso (cutelos e correntes que puxam), Mãe Aranha (teias que prendem e filhotes) e Golem Gnomo (mísseis e investida).",
+                                                          "No mapa: covis de subchefe, arenas de chefe e altares de invocação para ativar (com recompensa), com ícones no minimapa.",
+                                                          "8 pets (morcego, fadinha, lobinho, corvo, dragãozinho, golenzinho, olho flutuante e corujinha), cada um com um jeito de atacar; a carta de Mascote sorteia o pet e as seguintes sobem o nível.",
+                                                          "Animações refeitas: os braços não dão mais a volta inteira, cada tipo de arma tem o seu golpe (martelo de cima, espada em arco, lança em estocada...)."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.9",
+                                            "itens":  [
+                                                          "Mapa três vezes maior que o da 1.7, com morros bem mais altos, subidas, descidas e vales por todo lado. Três mapas novos: Terra dos Orcs, Pântano dos Trolls e Castelo dos Vampiros (12 mapas).",
+                                                          "A partida agora acontece num MUNDO: três níveis no mesmo mapa, cada um mais assustador (entardecer com névoa, depois lua de sangue), e no nível 4 um chefe do mundo muito difícil.",
+                                                          "Inimigos empurram e arremessam o herói. Totens da Duplicação (o próximo chefe vem em dobro, com recompensa dobrada), vasos que dão sorte, Potes do Azar (mais inimigos) e o evento Tempestade, uma chuva que machuca e vai fechando o...",
+                                                          "13 heróis novos, cada um com arma, ataques, evolução da arma (no nível 5 da arma), voz e retrato: Centauro Infernal, Cavaleiro Sem Cabeça (abóboras de fogo e risada), Rei Lagarto (sopro atômico), Lobisomem, Minotauro e Juggernaut...",
+                                                          "Orcs e trolls na horda (guerreiro, arqueiro, berserker e xamã que cura) e dois reis como chefes: o Rei Orc (machado em área, grito que chama orcs, investida) e o Rei Troll (totens de vudu que precisam ser quebrados, cura e chuva...",
+                                                          "Cooperativo: fica mais difícil com mais jogadores; cada um junta a sua própria experiência e sobe de nível sozinho.",
+                                                          "Pedidos dos amigos: botão COPIAR CÓDIGO na sala do cooperativo (o código aparece grande; Ctrl+V cola no campo de entrar); pulo duplo para todos desde o começo; os chefes Asmodeus e Amadeus agora são o Avatar de Asmodeus e o...",
+                                                          "Corrigido: no cooperativo, quem entrava numa partida que não começava no primeiro mapa podia ganhar uma cópia (clone) do próprio herói andando junto. Agora a fase carrega uma vez só e existe sempre exatamente um herói por jogador."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.8",
+                                            "itens":  [
+                                                          "Mapas gigantes: os nove mapas ficaram duas vezes e meia mais largos (cerca de seis vezes a área), com platôs novos, muito mais objetos, baús, santuários e vasos espalhados."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.7",
+                                            "itens":  [
+                                                          "Eventos novos: Cerco da Fortaleza (três ondas e um tesouro), Invasão Noturna (a noite cai e chegam criaturas especiais), Caçador de Heróis (um campeão persegue um jogador só) e um evento próprio em cada um dos seis mapas novos."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.6.1",
+                                            "itens":  [
+                                                          "Créditos completos da 4N: cada função com Yendo Leonardo, Leandro Leonardo Wagner DFSL, Dante Leandro Leonardo e Lucas Cósmico Supremo, subindo na tela com música."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.6",
+                                            "itens":  [
+                                                          "15 heróis novos, cada um com modelo, voz e arma própria (agora são 14 em Asmodeus e 15 em Amadeus, em duas colunas na tela de heróis): Revenant de Ferro, Centauro Maligno, Cavaleiro da Peste, Lorde Necromante, Gárgula Demoníaca..."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.5",
+                                            "itens":  [
+                                                          "COOPERATIVO de até 4 jogadores: crie uma sala na rede local (pelo IP) ou na internet (com um código, sem abrir porta no roteador) e joguem juntos contra a mesma horda; cada um com seu herói, suas armas e sua evolução."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.4",
+                                            "itens":  [
+                                                          "Hordas nascem direito: nunca na sua frente na tela, nunca dentro de pedras ou paredes e vindo de todos os lados."
+                                                      ]
+                                        }
+                                    ],
+                      "midia":  {
+                                    "versao":  "1",
+                                    "tag":  "midia",
+                                    "arquivo":  "midia-asmodeus-1.zip",
+                                    "sha256":  "7ec4852608b8453bded560305ae4ae425f94ddf38b3e2982d72ca2ca533c2c5e",
+                                    "tamanho":  986111
+                                }
                   }
               ],
     "launcher_versao":  "1.0.1",
