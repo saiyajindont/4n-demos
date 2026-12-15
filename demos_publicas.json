@@ -251,47 +251,6 @@
                                 }
                   },
                   {
-                      "id":  "lastknight",
-                      "nome":  "THE LAST KNIGHT",
-                      "versao":  "0.2.0",
-                      "tag":  "demo-lastknight-v0.2.0",
-                      "arquivo":  "lastknight-demo-0.2.0.zip",
-                      "exe":  "TheLastKnight.exe",
-                      "plataforma":  "windows",
-                      "demo_tipo":  "build",
-                      "tamanho":  649932400,
-                      "sha256":  "f74bc772680e2f4d1a0d907c44c3e4f5690178f4f443f3043d6c41044a94837a",
-                      "categoria":  [
-                                        "acao",
-                                        "aventura"
-                                    ],
-                      "novidades":  [
-                                        {
-                                            "versao":  "0.2.0",
-                                            "itens":  [
-                                                          "O jogo inteiro: o prólogo e mais sete regiões, cada uma com seu chefe, até o confronto final.",
-                                                          "O herói agora é o Cavaleiro Abóbora. A luz da abóbora reage ao combate, ao dano e à vitória.",
-                                                          "Novas armas (espadas, martelos, machados, montante, lanças, arcos, besta, arco mágico), armaduras por peça, ferreiro e mercador.",
-                                                          "10 idiomas: português, inglês, espanhol, francês, alemão, italiano, russo, japonês, chinês e coreano (Opções \u003e Idioma). Pelo 4N Launcher, o jogo já abre no idioma e na qualidade escolhidos lá."
-                                                      ]
-                                        },
-                                        {
-                                            "versao":  "0.1.0",
-                                            "itens":  [
-                                                          "Primeira versão jogável: o prólogo \"O Vilarejo em Chamas\", com 3 tipos de inimigo, um mini chefe, sobreviventes para salvar, segredos, baú, porta trancada e atalho.",
-                                                          "Personagens esculpidos a partir das artes de conceito do jogo."
-                                                      ]
-                                        }
-                                    ],
-                      "midia":  {
-                                    "versao":  "1",
-                                    "tag":  "midia",
-                                    "arquivo":  "midia-lastknight-1.zip",
-                                    "sha256":  "962468ab421d189d9dc9e2f4b5ab8851f6eb30fc5a3c0fdee802836f22d80ea4",
-                                    "tamanho":  1001471
-                                }
-                  },
-                  {
                       "id":  "grump",
                       "nome":  "THE GRUMP",
                       "versao":  "1.0.6",
@@ -613,6 +572,56 @@
                                     "arquivo":  "midia-asmodeus-1.zip",
                                     "sha256":  "7ec4852608b8453bded560305ae4ae425f94ddf38b3e2982d72ca2ca533c2c5e",
                                     "tamanho":  986111
+                                }
+                  },
+                  {
+                      "id":  "lastknight",
+                      "nome":  "THE LAST KNIGHT",
+                      "versao":  "1.0.0",
+                      "tag":  "demo-lastknight-v1.0.0",
+                      "arquivo":  "lastknight-demo-1.0.0.zip",
+                      "exe":  "TheLastKnight.exe",
+                      "plataforma":  "windows",
+                      "demo_tipo":  "build",
+                      "tamanho":  649312484,
+                      "sha256":  "db072f13841aa02b2f2e1bc01419016f4098018bb6bea73ffd3168d2be11353a",
+                      "categoria":  [
+                                        "acao",
+                                        "aventura"
+                                    ],
+                      "novidades":  [
+                                        {
+                                            "versao":  "1.0.0",
+                                            "itens":  [
+                                                          "O rosto do Cavaleiro Abóbora agora queima de verdade: olhos e boca em chamas (na 0.2.0 a abóbora saía lisa).",
+                                                          "O herói se ajoelha diante da Vela do Juramento.",
+                                                          "Esqueletos de 23 personagens refeitos: ombros e braços no lugar certo em todas as armaduras, inimigos e chefes.",
+                                                          "Uma Lágrima de Âmbar (mais um frasco de cura) escondida perto da névoa antes do Cavaleiro Negro e do Rei Caído."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "0.2.0",
+                                            "itens":  [
+                                                          "O jogo inteiro: o prólogo e mais sete regiões, cada uma com seu chefe, até o confronto final.",
+                                                          "O herói agora é o Cavaleiro Abóbora. A luz da abóbora reage ao combate, ao dano e à vitória.",
+                                                          "Novas armas (espadas, martelos, machados, montante, lanças, arcos, besta, arco mágico), armaduras por peça, ferreiro e mercador.",
+                                                          "10 idiomas: português, inglês, espanhol, francês, alemão, italiano, russo, japonês, chinês e coreano (Opções \u003e Idioma). Pelo 4N Launcher, o jogo já abre no idioma e na qualidade escolhidos lá."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "0.1.0",
+                                            "itens":  [
+                                                          "Primeira versão jogável: o prólogo \"O Vilarejo em Chamas\", com 3 tipos de inimigo, um mini chefe, sobreviventes para salvar, segredos, baú, porta trancada e atalho.",
+                                                          "Personagens esculpidos a partir das artes de conceito do jogo."
+                                                      ]
+                                        }
+                                    ],
+                      "midia":  {
+                                    "versao":  "1",
+                                    "tag":  "midia",
+                                    "arquivo":  "midia-lastknight-1.zip",
+                                    "sha256":  "962468ab421d189d9dc9e2f4b5ab8851f6eb30fc5a3c0fdee802836f22d80ea4",
+                                    "tamanho":  1001471
                                 }
                   }
               ],
