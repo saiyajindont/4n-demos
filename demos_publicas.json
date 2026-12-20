@@ -623,6 +623,150 @@
                                     "sha256":  "962468ab421d189d9dc9e2f4b5ab8851f6eb30fc5a3c0fdee802836f22d80ea4",
                                     "tamanho":  1001471
                                 }
+                  },
+                  {
+                      "id":  "pg2",
+                      "nome":  "PSICOPATA GOIANO 2.0 ONLINE",
+                      "versao":  "1.6.10",
+                      "tag":  "demo-pg2-v1.6.10",
+                      "arquivo":  "pg2-demo-1.6.10.zip",
+                      "exe":  "PsicopataGoiano2.exe",
+                      "plataforma":  "windows",
+                      "demo_tipo":  "build",
+                      "tamanho":  2127803810,
+                      "sha256":  "f92fd4b0437a7b159b781553831dfdef53ccab8dac2f5d4c286e75e9497def88",
+                      "categoria":  [
+                                        "multi",
+                                        "terror"
+                                    ],
+                      "novidades":  [
+                                        {
+                                            "versao":  "1.6.10",
+                                            "itens":  [
+                                                          "O Modo Historia agora e todo do Dario: uma campanha so, com pistas novas escondidas dentro das cenas dele.",
+                                                          "Capitulo 7 refeito como um noticiario de TV, do jeito do roteiro.",
+                                                          "Capitulo 5: a casa das fitas ficou bem maior, com uma fita em cada comodo e mais lugares para se esconder.",
+                                                          "Vozes: o Dario com a voz nova em todas as falas em portugues, e o apresentador de 1997 mexe a boca quando fala.",
+                                                          "Prologo: o no da gravata, o soco no espelho, a comissaria do aviao e o homem do caco no deserto refeitos.",
+                                                          "Ceu novo no jogo todo: de noite, estrelas de varias cores e tamanhos que piscam e uma lua cheia redonda (mapa de verdade da NASA); de dia, azul limpo com nuvens grandes.",
+                                                          "Luz mais equilibrada, nem escura nem estourada: postes com sombra, reflexos e a cor certa de cada hora do dia.",
+                                                          "Mapa muito maior: no lugar da rodovia e de Nova Veneza, um suburbio gigante, com casas, comercio, praca, corrego, gente e transito. A casa da mae do Dario fica la.",
+                                                          "Natureza mais bonita: capim seco alto, flores, moitas, pedras grandes com musgo e troncos ocos caidos.",
+                                                          "Lixo de verdade: lixeiras, sacos, caixas abertas, conteineres e cacambas novos, e bancos de praca de madeira gasta. Nas missoes, a caixa laranja no meio do nada virou tronco, pedra ou monte de lixo.",
+                                                          "Duas motos novas, desenhadas do zero: a Carcara, prateada, e a Bacurau, preta.",
+                                                          "As capsulas do Cesio 137 agora sao azuis e acendem no escuro."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.6.9",
+                                            "itens":  [
+                                                          "O efeito do cabelo do Dario e das quatro personalidades agora vai inteiro no jogo: algumas partes dele nao eram geradas, e o jogo usava outras parecidas no lugar."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.6.8",
+                                            "itens":  [
+                                                          "Jogando sozinho (Modo Historia ou explorar), o jogo nao se conecta mais a internet nem ao chat de voz, nem depois de sair de uma partida e comecar outra."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.6.7",
+                                            "itens":  [
+                                                          "Carros com som de verdade (motor, pneus, vento e troca de marcha), fumaca realista quando estragam e batidas que amassam e quebram farol, vidro e para-choque. O carro tambem aguenta muito mais batidas antes de parar.",
+                                                          "Chiado de pneu novo na derrapagem, na freada forte e na curva; na terra e na grama o som e de terra e de grama.",
+                                                          "Carro envenenado: na oficina, \"ENVENENAR O CARRO\" tem comando bravo, carburacao dupla, turbo com espirro, escape direto, freio esportivo, paredao de som, rebaixado e rodas novas. Alguns envenenados andam pela cidade.",
+                                                          "Nenhum carro nasce mais em cima de outro.",
+                                                          "Ao entrar no carro o pe nao atravessa mais a porta. O roubo de carro foi refeito: o motorista e puxado pela gola, cai no chao, levanta e foge; no carro trancado o vidro e quebrado com o cotovelo; e da para roubar pelo lado do...",
+                                                          "Motos: guidao e roda viram juntos, o pezinho sobe quando a moto anda e cada moto tem o seu jeito de subir e de pilotar.",
+                                                          "Sangue novo, com relevo e brilho molhado, que escorre e seca.",
+                                                          "O sol de frente nao ofusca mais a tela.",
+                                                          "Menus: com o controle a lista rola junto ate o item escolhido; o analogico direito rola e LT/RT pulam uma pagina. So com o teclado: setas, Enter, Esc e PageUp/PageDown.",
+                                                          "Pessoas: pulo de verdade, sem afundar no chao ao comecar a andar, e um andar mais natural para todos. A boca mexe junto com a voz.",
+                                                          "Mapa: o vao na borda da cidade foi fechado (nao da mais para cair no vazio), as areas novas tem acesso a pe e de carro, ha mais gente e mais carros nas ruas, e o canteiro de concreto do meio da Anhanguera saiu.",
+                                                          "Prologo revisto cena por cena (maos, gravata, sapato, chave e navalha), areia de verdade na mala, o apresentador da TV atras da mesa e o Velho Vidraceiro com menos brilho e falando mais devagar."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.6.6",
+                                            "itens":  [
+                                                          "O modo online ficou guardado por enquanto, e o nome do jogo na tela agora e PSICOPATA GOIANO 2.0. O menu tem o MODO HISTORIA e o \"Jogar sozinho (explorar)\", que ganhou tela propria: Dario ou civil, a pessoa e os primeiros passos.",
+                                                          "A campanha da Helena refeita (prologo e 6 capitulos).",
+                                                          "No explorar o Medo vem com 2 Cacos e Rachadura 70, com um aviso quando ele esta perto.",
+                                                          "\"Dormir ate o amanhecer\" na pausa do explorar; minimapa com o objetivo nas ruas do Modo Historia; o Diario do Dario destravado pelos capitulos, com EXTRAS depois da historia; \"COLECAO E SEGREDOS\" no menu da historia; o boteco do...",
+                                                          "Dario refeito do zero, bem mais realista: rosto de anatomia escaneada com pele de foto, cabelo em fios, olhos que piscam e boca que mexe quando ele fala.",
+                                                          "Carros novos: o Fusca e a picape Boiadeira. A cantina da Helena refeita e sibipirunas nas ruas.",
+                                                          "Atropelamento realista: sangue molhado que seca com o tempo, no chao, no para-choque e na roupa; quem sobrevive levanta mancando e pinga sangue; o pneu que passa na poca deixa rastro.",
+                                                          "Pneu que chia e deixa marca na derrapagem. A pose de queda que aparecia do nada foi corrigida.",
+                                                          "O quadro de informacoes sai da tela (segure Tab para ver). A praca ganhou gramado de verdade."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.6.5",
+                                            "itens":  [
+                                                          "Animações novas: entrar, sair e roubar carro, montar e cair da moto, levantar do chão e andar agachado.",
+                                                          "Ruas com canteiros, acostamento na rodovia e prédios e casas com visual novo.",
+                                                          "Desde a 1.6: modo história refeito do zero, com duas campanhas intercaladas, documentos para colecionar e dublagem brasileira nas falas novas."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.6",
+                                            "itens":  [
+                                                          "Modo história novo, refeito do zero, com duas campanhas intercaladas e créditos no fim.",
+                                                          "Personagens e mundos novos e 14 documentos para colecionar.",
+                                                          "A segunda protagonista tem jogabilidade própria: pistas, furtividade e quebra-cabeças.",
+                                                          "Dublagem brasileira nas falas novas (e versão em inglês) e muitas correções."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.5",
+                                            "itens":  [
+                                                          "MODO HISTORIA bem maior e sempre continuando: \"Continuar a historia\" segue sozinho de capitulo em capitulo. Uma segunda protagonista, a Helena, com capitulos proprios intercalados com os do Dario.",
+                                                          "Quebra-cabecas entre os capitulos (cifras, numeros, escolhas, sequencias), o Quadro de Misterios e colecionaveis: cartas, cartoes, fitas, boatos e o Seu Valdemar em cada mundo. E segredos.",
+                                                          "DUBLAGEM nova em portugues do Brasil, com sotaque e entonacao naturais.",
+                                                          "MOTOS: 125, esportiva, chopper e scooter, cada uma com o seu ronco. Carros novos (Fusca, limusine dos anos 30) e direcao nova: suspensao, derrapagem, freio de mao, cada carro com peso.",
+                                                          "Batidas: o carro derruba poste, arvore e placa; carro ganha de moto. Som de batida pela forca.",
+                                                          "Roubo de carro como no GTA (o Dario e os outros \"dele\" nao pedem licenca). Maos no volante e no guidao, pes nos pedais. Minimapa com o objetivo e as testemunhas.",
+                                                          "Correcoes: corrida, cair do mapa (volta ao ultimo chao), arvore flutuando, oculos, cenas.",
+                                                          "1.5.1: dublagem nova com sotaque brasileiro de verdade (o Dario com voz calma e sombria); capitulos bem maiores, com a historia espalhada e a Helena ligada ao Dario; transicoes mais tensas; puzzles explicados; assassinatos com..."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.4",
+                                            "itens":  [
+                                                          "10 trabalhos: 8 bicos novos no app Bicos do celular (gari, eletricista, frentista, garcom, gas, jornaleiro, picole, jardineiro), com o lugar marcado no mapa e na tela.",
+                                                          "Barbearia: 8 cores de cabelo (de graca na sala de espera, R$ 25 durante a Noite).",
+                                                          "Para o Dario: marcadores dos Cacos e do espelho mais perto, a Lembranca que falta e o aviso \"A Crise esta vindo\"; a faca e as Raizes mostram quando acertam.",
+                                                          "O jogador corre sem \"deslizar\" (corrida nova).",
+                                                          "Testado com robos jogando Noites inteiras sozinhos (Dario, policia e civis).",
+                                                          "Roubar carro do transito: o motorista desce de verdade e foge (ou filma); da para entrar em todo veiculo pela porta, inclusive no onibus.",
+                                                          "Mais leve e mais estavel: o jogo agora usa DirectX 11 (o Abismo roda com o dobro de quadros). Quem quiser o DirectX 12: atalho com -force-d3d12.",
+                                                          "Tremores mais frequentes (das 19h as 3h): mais gente vai parar nos outros mundos.",
+                                                          "O Vilao corre um pouco mais (antes ninguem que o via era alcancado). Correcoes: a tela de fim da Noite tem saida, o mouse fica solto no celular, digitar no celular nao mexe o personagem, e outras.",
+                                                          "LEMBRANCAS DE 1997: cada mundo esconde um objeto da vida do Dario (fita, retrato, carta da mae). O Dario guarda com E e ganha a Lembranca daquele mundo sem matar; quem achar antes destroi e vira prova.",
+                                                          "ESPELHO DO PASSADO: todo espelho guarda os ultimos 60 s. Quem nao e o Dario segura Q e ve as pessoas como almas azuis refazendo o caminho; o ataque do Dario aparece em vermelho e vira prova.",
+                                                          "Correcao: correndo e dirigindo, o corpo ficava de costas; agora fica de frente."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "1.3",
+                                            "itens":  [
+                                                          "Trilha que responde a cena: fica tensa com o Dario perto, a policia, o procurado ou a Crise.",
+                                                          "Sons da cidade no lugar: passaros, grilos, cachorros, boteco, TV, sino da igreja batendo as horas.",
+                                                          "A ponte do Abismo agora leva de verdade ate o Grande Espelho.",
+                                                          "Menus com os icones dos botoes do controle e dicas no rodape.",
+                                                          "Gente da rua corre sem \"deslizar\"; sair do carro nunca prende (procura um lugar livre; E rapido demais freia sozinho e desce); o corpo fica sentado direito no banco.",
+                                                          "Policial com a pistola na mao, mira no meio da tela e o tiro riscando o ar; no Mar, na agua, voce nada.",
+                                                          "Tela COMO JOGAR (menu, sala, pausa ou F1): papeis, o Dario e as personalidades, mundos, armas."
+                                                      ]
+                                        }
+                                    ],
+                      "midia":  {
+                                    "versao":  "1",
+                                    "tag":  "midia",
+                                    "arquivo":  "midia-pg2-1.zip",
+                                    "sha256":  "6a3777a09475356a321edb6e67b49e5c5e73b964b881b764367b6d240f135da6",
+                                    "tamanho":  717441
+                                }
                   }
               ],
     "launcher_versao":  "1.0.1",
