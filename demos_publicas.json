@@ -311,59 +311,6 @@
                                 }
                   },
                   {
-                      "id":  "ir",
-                      "nome":  "INFINITE REALMS",
-                      "versao":  "0.3.4",
-                      "tag":  "demo-ir-v0.3.4",
-                      "arquivo":  "ir-demo-0.3.4.zip",
-                      "exe":  "InfiniteRealms.exe",
-                      "plataforma":  "windows",
-                      "demo_tipo":  "build",
-                      "tamanho":  156834312,
-                      "sha256":  "d91914fb8bc0e19494319ae8a17bdfb1ad05aaf5c33358fc38d74ed577e56e08",
-                      "categoria":  [
-                                        "mundo",
-                                        "multi"
-                                    ],
-                      "novidades":  [
-                                        {
-                                            "versao":  "0.3.4",
-                                            "itens":  [
-                                                          "Corrigido: depois de morrer, ao sair e abrir o mundo de novo, o jogo ficava preso em \"Erguendo as ilhas...\". Agora o mundo abre normalmente e o túmulo continua lá, com os seus itens.",
-                                                          "Corrigido: os túmulos vazios repetidos que a versão 0.3.3 deixava no mundo somem sozinhos ao abrir o mundo.",
-                                                          "Corrigido: ir para longe e voltar perto do túmulo não cria mais um segundo túmulo com os mesmos itens.",
-                                                          "Corrigido: andando pelo mundo perto de um túmulo, as construções daquela região às vezes não apareciam."
-                                                      ]
-                                        },
-                                        {
-                                            "versao":  "0.3.3",
-                                            "itens":  [
-                                                          "Pesca com vara, âncora no barco, barco que pode ser consertado, ervas e poções, 6 joias e um expositor de itens.",
-                                                          "8 criaturas novas, um chefe regional novo e masmorras com decoração, armadilhas e passagens secretas.",
-                                                          "Animações novas de arco, besta, magia, golpes de uma e de duas mãos, machado, picareta e martelo.",
-                                                          "Multijogador: guardas, itens no chão, barco e música de combate iguais para todos os jogadores.",
-                                                          "Música própria para 4 chefes, música no menu e créditos novos.",
-                                                          "O jogo abre no idioma e na qualidade escolhidos no 4N Launcher (só na primeira vez).",
-                                                          "Mais leve: menos travadas na primeira vez que algo aparece na tela."
-                                                      ]
-                                        },
-                                        {
-                                            "versao":  "0.3.0",
-                                            "itens":  [
-                                                          "Versão em desenvolvimento: sobrevivência em mundo aberto num arquipélago sem fim.",
-                                                          "Multijogador pela internet com código de sala (até 10 jogadores) ou pela rede local."
-                                                      ]
-                                        }
-                                    ],
-                      "midia":  {
-                                    "versao":  "1",
-                                    "tag":  "midia",
-                                    "arquivo":  "midia-ir-1.zip",
-                                    "sha256":  "d15024647738506e5063e5abd3d45111401b3eac4efe75f61fba0f9962bc00bc",
-                                    "tamanho":  1716598
-                                }
-                  },
-                  {
                       "id":  "gulkar",
                       "nome":  "GUL\u0027KAR: O PRÍNCIPE DA GULA",
                       "versao":  "1.0.0",
@@ -766,6 +713,74 @@
                                     "arquivo":  "midia-pg2-1.zip",
                                     "sha256":  "6a3777a09475356a321edb6e67b49e5c5e73b964b881b764367b6d240f135da6",
                                     "tamanho":  717441
+                                }
+                  },
+                  {
+                      "id":  "ir",
+                      "nome":  "INFINITE REALMS",
+                      "versao":  "0.3.5",
+                      "tag":  "demo-ir-v0.3.5",
+                      "arquivo":  "ir-demo-0.3.5.zip",
+                      "exe":  "InfiniteRealms.exe",
+                      "plataforma":  "windows",
+                      "demo_tipo":  "build",
+                      "tamanho":  156930108,
+                      "sha256":  "8d3a159fdad47b77f934f4805da8d20edc9dfcdca08d25031e959cdd28ae80a4",
+                      "categoria":  [
+                                        "mundo",
+                                        "multi"
+                                    ],
+                      "novidades":  [
+                                        {
+                                            "versao":  "0.3.5",
+                                            "itens":  [
+                                                          "Domar animais: javali, cervo, lobo e urso. Solte no chão a comida de que ele gosta e fique longe até ele se acostumar; depois dá para dar comida na mão. O bestiário (J) mostra o que cada um come.",
+                                                          "Curral de verdade: a cerca segura os animais, a porteira é nova e o cocho guarda a comida que o rebanho come sozinho.",
+                                                          "Um casal alimentado tem filhotes, que crescem. Animal manso segue você, fica onde mandar e defende o dono (o cervo e os filhotes não brigam: fogem do perigo). Seus golpes e flechas não o ferem; só a faca abate.",
+                                                          "Transporte: chame o animal e suba no barco; ele nada até o barco e embarca junto (de 1 na jangada a 5 no cargueiro) e desce com você.",
+                                                          "Corrigido: barco que navegava para longe podia sumir, ou voltar ao lugar antigo ao reabrir o mundo.",
+                                                          "Corrigido: a mochila podia dizer que estava cheia mesmo com casas vazias, depois de reabrir o mundo ou entrar numa sala.",
+                                                          "Corrigido: item solto numa ladeira rolava morro abaixo. Agora fica onde caiu.",
+                                                          "Corrigido: o mar aparecia dentro do casco dos barcos, e o topo das paredes das ruínas ficava preto.",
+                                                          "Corrigido no multijogador: itens no chão e o barco não apareciam direito para os outros jogadores, a fundição produzia em cada computador, e os outros jogadores apareciam sem roupa e sem armas.",
+                                                          "Multijogador: todos na sala precisam estar na versão 0.3.5."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "0.3.4",
+                                            "itens":  [
+                                                          "Corrigido: depois de morrer, ao sair e abrir o mundo de novo, o jogo ficava preso em \"Erguendo as ilhas...\". Agora o mundo abre normalmente e o túmulo continua lá, com os seus itens.",
+                                                          "Corrigido: os túmulos vazios repetidos que a versão 0.3.3 deixava no mundo somem sozinhos ao abrir o mundo.",
+                                                          "Corrigido: ir para longe e voltar perto do túmulo não cria mais um segundo túmulo com os mesmos itens.",
+                                                          "Corrigido: andando pelo mundo perto de um túmulo, as construções daquela região às vezes não apareciam."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "0.3.3",
+                                            "itens":  [
+                                                          "Pesca com vara, âncora no barco, barco que pode ser consertado, ervas e poções, 6 joias e um expositor de itens.",
+                                                          "8 criaturas novas, um chefe regional novo e masmorras com decoração, armadilhas e passagens secretas.",
+                                                          "Animações novas de arco, besta, magia, golpes de uma e de duas mãos, machado, picareta e martelo.",
+                                                          "Multijogador: guardas, itens no chão, barco e música de combate iguais para todos os jogadores.",
+                                                          "Música própria para 4 chefes, música no menu e créditos novos.",
+                                                          "O jogo abre no idioma e na qualidade escolhidos no 4N Launcher (só na primeira vez).",
+                                                          "Mais leve: menos travadas na primeira vez que algo aparece na tela."
+                                                      ]
+                                        },
+                                        {
+                                            "versao":  "0.3.0",
+                                            "itens":  [
+                                                          "Versão em desenvolvimento: sobrevivência em mundo aberto num arquipélago sem fim.",
+                                                          "Multijogador pela internet com código de sala (até 10 jogadores) ou pela rede local."
+                                                      ]
+                                        }
+                                    ],
+                      "midia":  {
+                                    "versao":  "1",
+                                    "tag":  "midia",
+                                    "arquivo":  "midia-ir-1.zip",
+                                    "sha256":  "d15024647738506e5063e5abd3d45111401b3eac4efe75f61fba0f9962bc00bc",
+                                    "tamanho":  1716598
                                 }
                   }
               ],
