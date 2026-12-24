@@ -641,20 +641,26 @@
                   },
                   {
                       "id":  "pg2",
-                      "nome":  "PSICOPATA GOIANO 2.0 ONLINE",
-                      "versao":  "1.6.11",
-                      "tag":  "demo-pg2-v1.6.11",
-                      "arquivo":  "pg2-demo-1.6.11.zip",
+                      "nome":  "PSICOPATA GOIANO 2.0",
+                      "versao":  "1.6.12",
+                      "tag":  "demo-pg2-v1.6.12",
+                      "arquivo":  "pg2-demo-1.6.12.zip",
                       "exe":  "PsicopataGoiano2.exe",
                       "plataforma":  "windows",
                       "demo_tipo":  "build",
-                      "tamanho":  2143371090,
-                      "sha256":  "4413c33efd89358f7c3c06a83f191e8e271e3e0dc8e64a96757ba5bb95383357",
+                      "tamanho":  2143371017,
+                      "sha256":  "7d14ffe8c25b74480d7ed1c0ec0c30172b68858d89ff1bf30ef892b7363a54e2",
                       "categoria":  [
                                         "multi",
                                         "terror"
                                     ],
                       "novidades":  [
+                                        {
+                                            "versao":  "1.6.12",
+                                            "itens":  [
+                                                          "Correcao no onibus: quando o onibus e reposto em outro lugar da cidade, ele nao conta mais como parado num ponto do caminho (o passageiro nao desce mais no ponto errado)."
+                                                      ]
+                                        },
                                         {
                                             "versao":  "1.6.11",
                                             "itens":  [
@@ -754,23 +760,6 @@
                                                           "Roubo de carro como no GTA (o Dario e os outros \"dele\" nao pedem licenca). Maos no volante e no guidao, pes nos pedais. Minimapa com o objetivo e as testemunhas.",
                                                           "Correcoes: corrida, cair do mapa (volta ao ultimo chao), arvore flutuando, oculos, cenas.",
                                                           "1.5.1: dublagem nova com sotaque brasileiro de verdade (o Dario com voz calma e sombria); capitulos bem maiores, com a historia espalhada e a Helena ligada ao Dario; transicoes mais tensas; puzzles explicados; assassinatos com..."
-                                                      ]
-                                        },
-                                        {
-                                            "versao":  "1.4",
-                                            "itens":  [
-                                                          "10 trabalhos: 8 bicos novos no app Bicos do celular (gari, eletricista, frentista, garcom, gas, jornaleiro, picole, jardineiro), com o lugar marcado no mapa e na tela.",
-                                                          "Barbearia: 8 cores de cabelo (de graca na sala de espera, R$ 25 durante a Noite).",
-                                                          "Para o Dario: marcadores dos Cacos e do espelho mais perto, a Lembranca que falta e o aviso \"A Crise esta vindo\"; a faca e as Raizes mostram quando acertam.",
-                                                          "O jogador corre sem \"deslizar\" (corrida nova).",
-                                                          "Testado com robos jogando Noites inteiras sozinhos (Dario, policia e civis).",
-                                                          "Roubar carro do transito: o motorista desce de verdade e foge (ou filma); da para entrar em todo veiculo pela porta, inclusive no onibus.",
-                                                          "Mais leve e mais estavel: o jogo agora usa DirectX 11 (o Abismo roda com o dobro de quadros). Quem quiser o DirectX 12: atalho com -force-d3d12.",
-                                                          "Tremores mais frequentes (das 19h as 3h): mais gente vai parar nos outros mundos.",
-                                                          "O Vilao corre um pouco mais (antes ninguem que o via era alcancado). Correcoes: a tela de fim da Noite tem saida, o mouse fica solto no celular, digitar no celular nao mexe o personagem, e outras.",
-                                                          "LEMBRANCAS DE 1997: cada mundo esconde um objeto da vida do Dario (fita, retrato, carta da mae). O Dario guarda com E e ganha a Lembranca daquele mundo sem matar; quem achar antes destroi e vira prova.",
-                                                          "ESPELHO DO PASSADO: todo espelho guarda os ultimos 60 s. Quem nao e o Dario segura Q e ve as pessoas como almas azuis refazendo o caminho; o ataque do Dario aparece em vermelho e vira prova.",
-                                                          "Correcao: correndo e dirigindo, o corpo ficava de costas; agora fica de frente."
                                                       ]
                                         }
                                     ],
